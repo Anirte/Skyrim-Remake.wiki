@@ -51,4 +51,4 @@
 
 ## Where to find more
 
-- Source code and documents: the `CreationEngineRaytracing/` folder of this repository.
+- Source code and documents: the `CreationEngineRaytracing/docs` folder of this repository.
